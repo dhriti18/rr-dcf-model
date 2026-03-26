@@ -1,0 +1,10 @@
+segment,scenario,historical_cagr_pct,momentum_factor,year1_growth_pct
+Civil Aerospace,BEAR,22.3,0.4,8.9
+Civil Aerospace,BASE,22.3,0.7,15.6
+Civil Aerospace,BULL,22.3,1.0,22.3
+Defence,BEAR,9.2,0.4,3.7
+Defence,BASE,9.2,0.7,6.5
+Defence,BULL,9.2,1.0,9.2
+Power Systems,BEAR,13.5,0.4,5.4
+Power Systems,BASE,13.5,0.7,9.4
+Power Systems,BULL,13.5,1.0,13.4

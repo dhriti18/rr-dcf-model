@@ -1,0 +1,5 @@
+scenario,wacc_pct,terminal_growth_pct,fcf_margin_pct,sum_pv_fcf_bn,terminal_value_bn,pv_terminal_value_bn,enterprise_value_bn,equity_value_bn,implied_price_p,current_price_p,upside_pct
+BEAR,12.22,2.0,15.0,12.42,37.25,20.93,33.35,35.11,421.0,1200.5,-65.0
+BASE,10.22,2.5,18.0,17.27,68.06,41.84,59.11,60.87,729.0,1200.5,-39.2
+BULL,8.72,3.0,20.0,21.96,117.0,77.03,98.99,100.75,1207.0,1200.5,0.6
+WEIGHTED,-,-,-,-,-,-,-,-,772.0,1200.5,-35.7

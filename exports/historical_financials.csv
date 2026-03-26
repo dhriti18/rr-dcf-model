@@ -1,0 +1,19 @@
+year,segment,revenue_bn,operating_profit_bn,operating_margin_pct
+2025,Civil Aerospace,10.38,2.13,20.5
+2025,Defence,4.77,0.689,14.4
+2025,Power Systems,4.892,0.852,17.4
+2024,Civil Aerospace,9.04,1.505,16.6
+2024,Defence,4.52,0.644,14.2
+2024,Power Systems,4.27,0.56,13.1
+2023,Civil Aerospace,7.3,0.85,11.6
+2023,Defence,4.1,0.562,13.7
+2023,Power Systems,3.97,0.413,10.4
+2022,Civil Aerospace,5.68,0.143,2.5
+2022,Defence,3.66,0.432,11.8
+2022,Power Systems,3.35,0.281,8.4
+2021,Civil Aerospace,4.5,-0.172,-3.8
+2021,Defence,3.37,0.457,13.6
+2021,Power Systems,2.75,0.242,8.8
+2020,Civil Aerospace,5.08,-2.57,-50.6
+2020,Defence,3.366,0.448,13.3
+2020,Power Systems,2.74,0.178,6.5

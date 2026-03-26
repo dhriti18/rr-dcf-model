@@ -1,0 +1,32 @@
+category,input,value,source
+WACC,Beta,1.17,Yahoo Finance
+WACC,Risk-Free Rate,4.6%,UK 10Y Gilt (March 2026)
+WACC,Equity Risk Premium,5.0%,Damodaran
+WACC,Cost of Equity,10.4%,CAPM: Rf + β(Rm-Rf)
+WACC,Cost of Debt (pre-tax),7.1%,Interest / Total Debt
+WACC,Tax Rate,25%,UK Corporate Tax
+WACC,Equity Weight,95.9%,Market Cap / (MC + Debt)
+WACC,Debt Weight,4.1%,Debt / (MC + Debt)
+WACC,Base WACC,10.21%,Calculated
+Valuation,Shares Outstanding,8.35bn,Yahoo Finance
+Valuation,Net Debt,£-1.76bn,Total Debt - Cash
+Valuation,Current Share Price,1200.5p,Yahoo Finance
+Base Year (2025),Total Revenue,£20.04bn,Annual Report
+Base Year (2025),Free Cash Flow,£3.58bn,Annual Report
+Base Year (2025),FCF Margin,17.9%,FCF / Revenue
+Bear Case,WACC,12.21%,Base + 2.0pp recession premium
+Bear Case,FCF Margin,15%,Margin compression
+Bear Case,Terminal Growth,2.0%,Inflation only
+Bear Case,Momentum Factor,0.4,40% of historical CAGR
+Base Case,WACC,10.21%,No adjustment
+Base Case,FCF Margin,18%,Maintain 2025 level
+Base Case,Terminal Growth,2.5%,Inflation + 0.5%
+Base Case,Momentum Factor,0.7,70% of historical CAGR
+Bull Case,WACC,8.71%,Base - 1.5pp (lower risk)
+Bull Case,FCF Margin,20%,Operating leverage
+Bull Case,Terminal Growth,3.0%,Inflation + aerospace growth
+Bull Case,Momentum Factor,1.0,100% of historical CAGR
+Macro,UK GDP Growth 2026,1.3%,IMF WEO Jan 2026
+Macro,UK GDP Growth 2027,1.5%,IMF WEO Jan 2026
+Macro,UK GDP Growth 2028-30,1.4%,IMF WEO Jan 2026
+Macro,UK Inflation Target,2.0%,Bank of England
